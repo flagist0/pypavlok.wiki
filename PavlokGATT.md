@@ -6,6 +6,7 @@
 
 Listed here are the GATT services and their characteristics, with the full UUID codes and access properties, with a discussion of the input and ouput data formats.
 
+---
 ## Generic Access Service
 UUID: 00001800-0000-1000-8000-00805f9b34fb	
 
@@ -15,6 +16,7 @@ UUID: 00002a00-0000-1000-8000-00805f9b34fb
 ### Appearance characteristic
 UUID: 00002a01-0000-1000-8000-00805f9b34fb
 
+---
 ## Device Information Service
 UUID: 0000180a-0000-1000-8000-00805f9b34fb
 
@@ -42,6 +44,7 @@ UUID: 00002a25-0000-1000-8000-00805f9b34fb
 ### Software Revision String characteristic
 UUID: 00002a28-0000-1000-8000-00805f9b34fb
 
+---
 ## Accelerometer Service
 UUID: f211b484-50cd-4dbd-97ef-baf1cba7b36a
 
@@ -56,6 +59,7 @@ UUID: bcf9db43-b768-4382-b4a4-dceddb0da82d
 ### Unknown characteristic
 UUID: b641cb90-62e0-4cea-983e-498550c27305
 
+---
 ## Pavlok Action Service
 UUID: 75dbc164-476f-44ec-8894-23fd0bb2f081
 
@@ -90,7 +94,8 @@ UUID: c2e1d352-55a0-4316-b61c-0ebd1e8d419f
 ### Unknown characteristic
 UUID: 6647679b-2bf8-4baf-bdd2-969f51aeb90e
 
-## Unknown Service
+---
+## Unknown Service (Battery Pool Service?)
 UUID: a8eff82f-c9cc-4d4b-af74-28b42528cfcf
 
 ### Battery Pool Period characteristic
@@ -101,12 +106,14 @@ pyPavlok ID: BATTERY_POOL_PERIOD
 ### Unknown characteristic
 UUID: 04402e31-73af-49b6-a009-a51856c11711
 
+---
 ## Alarm Service
 UUID: f908cf88-ea53-4145-9c32-0bf31d169e42
 
 ### Alarm Function characteristic
 UUID: e6b17021-195d-4e84-b216-034caeb05498
 
+---
 ## Unknown Service
 UUID: 2df21a31-ebba-40bb-bfe5-e5ac55a5e956
 
@@ -116,6 +123,7 @@ UUID: fbdd1135-9121-49de-bc0d-fc7432486afb
 ### Unknown characteristic
 UUID: 4149908d-0d64-409c-bdef-8a3e105e89c8
 
+---
 ## Unknown Service
 UUID: 1d14d6ee-fd63-4fa1-bfa4-8f47b42119f0
 
@@ -128,6 +136,7 @@ UUID: 984227f3-34fc-4045-a5d0-2c581f81a153
 ### Unknown characteristic
 UUID: 9673d35f-773e-4b84-b9e1-108f88533d72
 
+---
 ## Unknown Service
 UUID: e04e83bc-c303-49f4-b3a4-92c72996662c
 
