@@ -101,18 +101,36 @@ pyPavlok ID: BATTERY_POOL_PERIOD
 ### Unknown
 UUID: 04402e31-73af-49b6-a009-a51856c11711
 
-f908cf88-ea53-4145-9c32-0bf31d169e42
-	e6b17021-195d-4e84-b216-034caeb05498	Alarm function
+## Alarm Service
+UUID: f908cf88-ea53-4145-9c32-0bf31d169e42
 
-2df21a31-ebba-40bb-bfe5-e5ac55a5e956
-	fbdd1135-9121-49de-bc0d-fc7432486afb
-	4149908d-0d64-409c-bdef-8a3e105e89c8
+### Alarm function
+UUID: e6b17021-195d-4e84-b216-034caeb05498
 
-1d14d6ee-fd63-4fa1-bfa4-8f47b42119f0
-	f7bf3564-fb6d-4e53-88a4-5e37e0326063
-	984227f3-34fc-4045-a5d0-2c581f81a153
-	9673d35f-773e-4b84-b9e1-108f88533d72
+## Unknown Service
+UUID: 2df21a31-ebba-40bb-bfe5-e5ac55a5e956
 
-e04e83bc-c303-49f4-b3a4-92c72996662c
-	57a6e8cb-2971-4950-8883-e345290711aa
+### Unknown
+UUID: fbdd1135-9121-49de-bc0d-fc7432486afb
+
+### Unknown
+UUID: 4149908d-0d64-409c-bdef-8a3e105e89c8
+
+## Unknown Service
+UUID: 1d14d6ee-fd63-4fa1-bfa4-8f47b42119f0
+
+### Unknown
+UUID: f7bf3564-fb6d-4e53-88a4-5e37e0326063
+
+### Unknown
+UUID: 984227f3-34fc-4045-a5d0-2c581f81a153
+
+### Unknown
+UUID: 9673d35f-773e-4b84-b9e1-108f88533d72
+
+## Unknown Service
+UUID: e04e83bc-c303-49f4-b3a4-92c72996662c
+
+### Unknown
+UUID: 57a6e8cb-2971-4950-8883-e345290711aa
 
