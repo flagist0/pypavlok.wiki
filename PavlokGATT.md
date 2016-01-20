@@ -7,7 +7,6 @@
 Listed here are the GATT services and their characteristics, with the full UUID codes and access properties, with a discussion of the input and ouput data formats.
 
 ## Generic Access Service
-
 UUID: 00001800-0000-1000-8000-00805f9b34fb	
 
 ### Device Name
@@ -16,18 +15,42 @@ UUID: 00002a00-0000-1000-8000-00805f9b34fb
 ### Appearance
 UUID: 00002a01-0000-1000-8000-00805f9b34fb
 
-0000180a-0000-1000-8000-00805f9b34fb	Device Information	DEVICE_INFORMATION_SERVICE_UUID
-	00002A27-0000-1000-8000-00805F9B34FB	Hardware Revision String	HARDWARE_REVISION_UUID
-	00002A26-0000-1000-8000-00805F9B34FB	FirmwareRevision String	FIRMWARE_REVISION_UUID
-	00002a29-0000-1000-8000-00805f9b34fb	Manufacturer Name String
-	00002a24-0000-1000-8000-00805f9b34fb	Model Number String
-	00002a25-0000-1000-8000-00805f9b34fb	Serial Number String
-	00002a28-0000-1000-8000-00805f9b34fb	Software Revision String
+## Device Information Service
+UUID: 0000180a-0000-1000-8000-00805f9b34fb
+AndroidPavlok ID: DEVICE_INFORMATION_SERVICE_UUID
 
-f211b484-50cd-4dbd-97ef-baf1cba7b36a		ACCELEROMETER_SERVICES
-	bcf9db43-b768-4382-b4a4-dceddb0da82d
-	b641cb90-62e0-4cea-983e-498550c27305
-	b641c9b0-62e0-4cea-983e-498550c27305	Hand movements
+### Hardware Revision String
+UUID: 00002A27-0000-1000-8000-00805F9B34FB
+AndroidPavlok ID: HARDWARE_REVISION_UUID
+
+### FirmwareRevision String	
+UUID: 00002A26-0000-1000-8000-00805F9B34FB
+AndroidPavlok ID: FIRMWARE_REVISION_UUID
+
+### Manufacturer Name String
+UUID: 00002a29-0000-1000-8000-00805f9b34fb
+
+### Model Number String
+UUID: 00002a24-0000-1000-8000-00805f9b34fb
+
+### Serial Number String
+UUID: 00002a25-0000-1000-8000-00805f9b34fb
+
+### Software Revision String
+UUID: 00002a28-0000-1000-8000-00805f9b34fb
+
+### Accelerometer Service
+UUID: f211b484-50cd-4dbd-97ef-baf1cba7b36a
+pyPavlok ID: ACCELEROMETER_SERVICES
+
+### Hand movements
+UUID: b641c9b0-62e0-4cea-983e-498550c27305	
+
+### Unknown characteristic
+UUID: bcf9db43-b768-4382-b4a4-dceddb0da82d
+
+### Unknown characteristic
+UUID: b641cb90-62e0-4cea-983e-498550c27305
 
 75dbc164-476f-44ec-8894-23fd0bb2f081	PAVLOK_ACTION_SERVICE_UUID
 	0102A282-7F71-4D53-85D4-C5F039491DE5	LED Commands	PAVLOK_ACTION_LED_UUID
