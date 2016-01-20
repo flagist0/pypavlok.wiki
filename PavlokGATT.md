@@ -107,7 +107,7 @@ pyPavlok ID: BATTERY_POOL_PERIOD
 UUID: 04402e31-73af-49b6-a009-a51856c11711
 
 ---
-## Alarm Service
+## Alarm Function Service
 UUID: f908cf88-ea53-4145-9c32-0bf31d169e42
 
 ### Alarm Function characteristic
