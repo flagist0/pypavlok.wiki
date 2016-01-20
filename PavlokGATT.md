@@ -7,6 +7,7 @@
 Listed here are the GATT services and their characteristics, with the full UUID codes and access properties, with a discussion of the input and ouput data formats.
 
 ## Generic Access Service
+
 UUID: 00001800-0000-1000-8000-00805f9b34fb	
 
 ### Device Name
